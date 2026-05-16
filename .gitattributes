@@ -1,0 +1,15 @@
+# Normalize line endings for cross-platform clones
+* text=auto
+
+*.cs     text diff=csharp
+*.csproj text
+*.sln    text
+*.md     text
+*.config text
+*.resx   text
+
+*.png    binary
+*.ico    binary
+*.dll    binary
+*.exe    binary
+*.pfx    binary

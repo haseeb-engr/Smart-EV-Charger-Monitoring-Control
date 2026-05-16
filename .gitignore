@@ -1,0 +1,72 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# NuGet
+packages/
+!**/packages/build/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ClickOnce / publish output
+Publish/
+**/Application Files/
+*.application
+*.manifest
+*.deploy
+setup.exe
+*.msi
+*.msm
+*.msp
+
+# Code analysis / diagnostics
+*.Cache
+*.CodeAnalysisLog.xml
+*.opensdf
+*.sdf
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Signing keys (do not commit)
+*.pfx
+*.publishsettings
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# OS
+.DS_Store
+
+# Local secrets / overrides
+*.local.config
+secrets.json
+appsettings.*.local.json
+
+# Archives / large binaries (use GitHub Releases for installers)
+*.rar
+*.zip
+*.7z
